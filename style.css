@@ -1,0 +1,59 @@
+@font-face{font-family:dm;src:url(assets/dm-sans-latin-wght-normal.woff2)}
+@font-face{font-family:thai;src:url(assets/noto-sans-thai-thai-wght-normal.woff2)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;--blue:#254eff;--ink:#141927;--line:#d9dade;--paper:#fafaf7}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px dm,thai,sans-serif}
+a,button{color:inherit;text-decoration:none;background:none;border:none;cursor:pointer;padding:0;font:inherit;transition:color .2s,transform .2s,background .2s}
+a{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:650}
+a:hover,button:hover{color:var(--blue)}
+a:active,button:active{transform:scale(.98)}
+.skip{position:absolute;top:-100px;background:white;padding:10px;z-index:2}
+.skip:focus{top:0}
+svg{width:18px;height:18px;stroke:currentColor;stroke-width:2.4;fill:none}
+header{border-bottom:1px solid var(--line)}
+nav,main,footer{width:min(88%,1120px);margin:auto}
+nav,footer{display:flex;align-items:center;gap:34px;height:83px}
+.brand{margin-right:auto;font-size:24px;letter-spacing:-1.2px;font-weight:950}
+.brand svg{color:var(--blue);width:33px;height:33px;transition:transform .35s}
+.brand:hover svg{transform:rotate(90deg)}
+.pill,.primary{border-radius:28px;padding:0 20px}
+.pill{border:1.5px solid var(--ink)}
+.pill:hover{background:var(--ink);color:white}
+.hero{display:grid;grid-template-columns:53% 46%;align-items:center;justify-content:space-between;padding:clamp(45px,6vw,82px) 0;animation:enter .5s ease-out}
+@keyframes enter{from{opacity:0;transform:translateY(10px)}}
+h1{font-size:clamp(80px,9vw,135px);font-weight:850;letter-spacing:-.084em;line-height:.9;margin:0 0 26px -.05em}
+em{font-style:normal;color:var(--blue)}
+p{color:#464956;font-size:18px;line-height:1.75;margin:0 0 24px}
+.hero img{width:100%;height:auto}
+.primary{background:var(--blue);color:white;height:51px;gap:20px;padding:0 24px}
+.primary:hover{background:#1533ca;color:white;transform:translateY(-2px)}
+#work{border-top:1px solid var(--ink);padding:36px 0 68px}
+h2{margin:0 0 26px;font-size:34px;font-weight:740;letter-spacing:-1.25px}
+h2 span{font-size:14px;letter-spacing:0;vertical-align:super;color:var(--blue);margin-left:5px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.projects button{text-align:left;display:block;min-width:0}
+.frame{display:block;border-radius:18px;background:#f6bcd2;padding:7%;overflow:hidden}
+button+button .frame{background:#ffbb80}
+.frame img{width:100%;height:auto;display:block;border-radius:7px;box-shadow:0 8px 16px #46183225;transition:transform .3s}
+button:hover img{transform:scale(1.03)}
+strong{font-size:26px;letter-spacing:-.9px;display:flex;justify-content:space-between;align-items:center;margin:18px 0 5px}
+strong svg{width:23px;height:23px}
+strong+span{color:#535667}
+footer{border-top:1px solid var(--line);justify-content:space-between}
+dialog{border:none;border-radius:20px;padding:0;background:white;color:inherit;max-width:min(92%,740px);max-height:90svh}
+dialog::backdrop{background:#060c26a6}
+dialog img{display:block;width:100%}
+article{padding:24px}
+article h2{margin-bottom:10px}
+article p{font-size:16px;margin-bottom:14px}
+small{color:var(--blue);font-weight:650}
+form{position:sticky;top:0;height:0;z-index:1}
+form button{position:absolute;top:10px;right:10px;width:44px;height:44px;line-height:1;font-size:30px;background:white;border:1px solid;border-radius:50%}
+@media(max-width:950px){.wide{display:none}.hero p{font-size:16px}}
+@media(max-width:700px){
+nav{gap:15px;height:70px;font-size:14px}.pill{padding:0 12px}.brand{font-size:19px;gap:6px}.brand svg{width:26px}
+.hero,.projects{grid-template-columns:1fr}.hero{padding:38px 0 20px;gap:15px}.hero img{width:min(90%,365px);justify-self:center}
+h1{font-size:clamp(58px,16vw,90px);margin-bottom:18px}h1 br{display:none}em{display:block}.hero p{margin-bottom:18px}
+h2{font-size:27px}.projects{gap:34px}#work{padding:26px 0 44px}strong{font-size:22px}footer{font-size:13px;gap:5px}article{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

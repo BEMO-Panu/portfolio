@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="th" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BEMO — Portfolio</title>
+<meta name="description" content="ผลงานเว็บของ BEMO ตั้งแต่ตู้ถ่ายรูป Pichi! ไปจนถึงเครื่องเล่นเพลง Needle">
+<meta property="og:title" content="BEMO — Portfolio">
+<meta property="og:description" content="Pichi! Photo Booth และ Needle Music Player">
+<meta name="page-type" content="software"><meta name="site-kind" content="software">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#work">ข้ามไปดูผลงาน</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="flower" viewBox="-20 -20 40 40"><path d="M-19 0h38M0-19v38M-13-13l26 26M13-13l-26 26" stroke-width="7"/></symbol>
+</svg>
+<header><nav>
+<a class="brand" href="#top"><svg><use href="#flower"/></svg>BEMO</a>
+<a href="#work">ผลงาน</a>
+<a class="pill" href="https://github.com/BEMO-Panu" target="_blank" rel="noopener">GitHub <svg><use href="#out"/></svg></a>
+</nav></header>
+<main>
+<section class="hero" data-enter>
+<div>
+<h1>Hi, I’m<br><em>BEMO.</em></h1>
+<p>ผมชอบทำเว็บที่หยิบของใกล้ตัวมาให้ลองเล่นในเบราว์เซอร์<br class="wide"> ตั้งแต่ตู้ถ่ายรูปไปจนถึงเครื่องเล่นแผ่นเสียง</p>
+<a href="#work" class="primary">ดูผลงาน <svg viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></svg></a>
+</div>
+<img width="500" height="380" src="assets/studio.svg" alt="คอมพิวเตอร์เรโทรหน้าจอยิ้ม">
+</section>
+<section id="work">
+<h2>ผลงานที่เลือกมา <span>02</span></h2>
+<div class="projects">
+<button data-project="pichi">
+<span class="frame"><img src="assets/pichi.png" width="1440" height="900" alt="หน้าถ่ายรูป Pichi พร้อมฟิลเตอร์และแถบรูปสามช่อง"></span>
+<strong>Pichi! Photo Booth <svg><use href="#out"/></svg></strong>
+<span>ถ่าย 3 ช็อต เลือกฟิลเตอร์ แล้วเก็บเป็นแถบรูป</span>
+</button>
+<button data-project="needle">
+<span class="frame"><img src="assets/needle.png" width="1440" height="900" alt="หน้าเครื่องเล่นแผ่นเสียงสีส้มและคลังเพลงใน Needle"></span>
+<strong>Needle <svg><use href="#out"/></svg></strong>
+<span>ค้นหาเพลงแล้วฟังผ่านเครื่องเล่นแผ่นเสียงจำลอง</span>
+</button>
+</div>
+</section>
+</main>
+<footer><a href="https://github.com/BEMO-Panu">github.com/BEMO-Panu <svg><use href="#out"/></svg></a><a href="#top">กลับด้านบน ↑</a></footer>
+<dialog aria-labelledby="project-title">
+<form method="dialog"><button aria-label="ปิด">×</button></form>
+<img id="detail" alt="">
+<article><h2 id="project-title"></h2><p></p><small></small></article>
+</dialog>
+<script>
+const details={
+ pichi:['Pichi! Photo Booth','เลือกถ่ายจากกล้องหรือใช้ภาพจากเครื่องได้ทีละ 3 รูป ลองเปลี่ยนโทนสีได้ 12 แบบและปรับความเข้มก่อนบันทึกเป็น PNG ภาพทั้งหมดประมวลผลในเบราว์เซอร์ จึงไม่ต้องส่งรูปขึ้นเซิร์ฟเวอร์','JavaScript · Canvas 2D · MediaDevices'],
+ needle:['Needle','เมื่อกดเล่นเพลง แผ่นเสียงจะหมุนและหัวเข็มจะเลื่อนตามเวลา เปิดไฟล์เพลงจากเครื่อง ฟังตัวอย่างจาก iTunes หรือค้นหาและเล่นวิดีโอ YouTube ได้ในหน้าเดียวกัน','JavaScript · Node.js · YouTube IFrame API']
+}
+const dialog=document.querySelector('dialog')
+for(const button of document.querySelectorAll('[data-project]')){
+ button.onclick=()=>{
+  const [title,description,tools]=details[button.dataset.project]
+  const image=button.querySelector('img')
+  document.querySelector('#detail').src=image.src
+  document.querySelector('#detail').alt=image.alt
+  dialog.querySelector('h2').textContent=title
+  dialog.querySelector('p').textContent=description
+  dialog.querySelector('small').textContent=tools
+  dialog.showModal()
+ }
+}
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+</script>
+</body>
+</html>
