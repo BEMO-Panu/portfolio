@@ -13,10 +13,8 @@
 <a class="skip" href="#about">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
-<symbol id="flower" viewBox="-20 -20 40 40"><path d="M-19 0h38M0-19v38M-13-13l26 26M13-13l-26 26" stroke-width="7"/></symbol>
 </svg>
 <header><nav aria-label="Main">
-<a class="brand" href="#top"><svg><use href="#flower"/></svg>BEMO</a>
 <a href="#about">About Me</a>
 <a href="#work">Projects</a>
 <a href="#activities">Activities</a>
@@ -28,8 +26,10 @@
 <div>
 <p id="about-title">About Me</p>
 <h1>Panu<br>Pornthawanwongsa</h1>
-<p>I study computer engineering at Srinakharinwirot University. I design interfaces and build web apps, from a tool that shows how binary search trees work to games for people with Alzheimer’s disease.</p>
+<div class="intro-actions">
 <a href="#work" class="primary">View projects <svg viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></svg></a>
+<a class="resume" href="assets/Panu-Pornthawanwongsa-Resume.pdf" download type="application/pdf">Download Resume <svg aria-hidden="true" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
+</div>
 </div>
 <img width="296" height="355" src="assets/panu.jpg" alt="Panu Pornthawanwongsa">
 </div>
@@ -44,30 +44,30 @@
 </div>
 </section>
 <section id="work">
-<h2>Selected Projects <span>05</span></h2>
+<h2>Projects</h2>
 <details>
-<summary><span>01</span><div><b>Binary Search Tree Visualizer</b><p>An interactive guide to binary search trees</p></div><small>JavaScript</small></summary>
-<div class="description"><p>I built a web app where students can insert and delete nodes and step through tree traversals. The diagram updates in real time so students can see how each operation works.</p><small>HTML5 · CSS · JavaScript</small></div>
+<summary><span>01</span><div><b>BrainFit Application</b><p>Interactive activities for people with Alzheimer’s disease</p></div><small>UI/UX · React.js</small></summary>
+<div class="description"><p>I designed the interface and built the front end in React. My work focused on how people find an activity, understand what to do and start playing.</p><p>I worked with a multidisciplinary team to make the screens easier to navigate and the activities more accessible.</p><time datetime="2025-08-24">Aug 24 – Oct 8, 2025</time><small>React.js · UI/UX Design · Front-End Development</small></div>
 </details>
 <details>
-<summary><span>02</span><div><b>BrainFit</b><p>Interactive activities for people with Alzheimer’s disease</p></div><small>UI/UX · React.js</small></summary>
-<div class="description"><p>I designed the interface and built the front end. I worked with a multidisciplinary team to make the games and activities easier to find and use.</p><small>React.js · UI/UX Design · Front-End Development</small></div>
+<summary><span>02</span><div><b>Binary Search Tree Visualizer</b><p>An interactive guide to binary search trees</p></div><small>JavaScript</small></summary>
+<div class="description"><p>I built the controls for inserting and deleting nodes and connected them to a diagram that updates after each operation.</p><p>Students can also step through a traversal to see the order in which the algorithm visits nodes and compare that order with the shape of the tree.</p><small>HTML5 · CSS · JavaScript</small></div>
 </details>
 <details>
 <summary><span>03</span><div><b>TedE</b><p>A GPA calculator and academic leaderboard</p></div><small>React.js · Firebase</small></summary>
-<div class="description"><p>I built a platform for managing student records and courses, calculating semester and cumulative GPAs, and displaying academic rankings. I also implemented authentication, integrated APIs and managed the database.</p><small>React.js · HTML5 · CSS · JavaScript · Firebase</small></div>
+<div class="description"><p>I built tools to manage student records and courses. The grade calculator uses those records to show results for a single term and across semesters.</p><p>I implemented user authentication, integrated APIs and managed the database behind the grade calculator and leaderboard.</p><small>React.js · HTML5 · CSS · JavaScript · Firebase</small></div>
 </details>
 <details>
 <summary><span>04</span><div><b>SepsisLens</b><p>A machine learning prototype for early sepsis risk assessment</p></div><small>Machine Learning</small></summary>
-<div class="description"><p>I built a prototype that processes patient data to estimate sepsis risk. The dashboard simulates real-time monitoring, displays risk scores and triggers alerts when scores reach a predefined threshold.</p><small>Python · Machine Learning · SQLite</small></div>
+<div class="description"><p>I built a data processing workflow that connects patient records with a machine learning model. The dashboard displays the resulting risk scores.</p><p>I simulated real-time monitoring and added automatic alerts when scores reached a predefined threshold. The project was a prototype for exploring early risk assessment.</p><small>Python · Machine Learning · SQLite</small></div>
 </details>
 <details>
 <summary><span>05</span><div><b>Two-Hands</b><p>A marketplace for buying, selling and auctioning secondhand goods</p></div><small>Node.js · PostgreSQL</small></summary>
-<div class="description"><p>I built the storefront and back end for managing products, shops, orders and reviews. I also developed REST APIs, managed the database and implemented authentication and access controls.</p><small>HTML5 · CSS · JavaScript · Node.js · SQL · PostgreSQL · SQLite · Supabase</small></div>
+<div class="description"><p>I built the storefront and the back end for managing shops, product listings, orders and reviews. Buyers can browse listings and take part in auctions.</p><p>I developed REST APIs, managed the database and implemented authentication and access controls for users.</p><small>HTML5 · CSS · JavaScript · Node.js · SQL · PostgreSQL · SQLite · Supabase</small></div>
 </details>
 </section>
 <section id="activities">
-<h2>Activities &amp; Leadership <span>05</span></h2>
+<h2>Activities</h2>
 <div class="roles">
 <section><h3>SWU Run Together 2025 &amp; 2026</h3><small>Head of Photography</small><p>I led the photography team for both events, assigned roles and coordinated coverage throughout each run.</p></section>
 <section><h3>Metaverse Workshop</h3><small>Instructor</small><p>I taught 3D modeling in Blender and helped participants troubleshoot their work. I also supported training for SWU Metaverse and joint projects with the Faculty of Nursing.</p></section>
@@ -77,6 +77,6 @@
 </div>
 </section>
 </main>
-<footer><a href="https://github.com/BEMO-Panu">github.com/BEMO-Panu <svg><use href="#out"/></svg></a><a href="#top">Back to top ↑</a></footer>
+<footer><a href="https://github.com/BEMO-Panu">github.com/BEMO-Panu <svg><use href="#out"/></svg></a></footer>
 </body>
 </html>
