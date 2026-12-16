@@ -1,124 +1,82 @@
 <!doctype html>
-<html lang="th" data-type="software">
+<html lang="en" data-type="software">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Panu Pornthawanwongsa — BEMO Portfolio</title>
-<meta name="description" content="ผลงานด้านวิศวกรรมคอมพิวเตอร์ของ Panu Pornthawanwongsa ทั้งเว็บแอปพลิเคชัน การออกแบบ UI/UX และ Machine Learning">
-<meta property="og:title" content="Panu Pornthawanwongsa — BEMO Portfolio">
-<meta property="og:description" content="ผลงาน การศึกษา และกิจกรรมด้านวิศวกรรมคอมพิวเตอร์ที่มหาวิทยาลัยศรีนครินทรวิโรฒ">
-<meta name="page-type" content="software"><meta name="site-kind" content="software">
+<title>Panu Pornthawanwongsa — Portfolio</title>
+<meta name="description" content="Computer engineering projects, design work and campus activities by Panu Pornthawanwongsa at Srinakharinwirot University.">
+<meta property="og:title" content="Panu Pornthawanwongsa — Portfolio">
+<meta property="og:description" content="Explore my work in web development, UI/UX design and machine learning.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
-<a class="skip" href="#work">ข้ามไปดูผลงาน</a>
+<a class="skip" href="#about">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
 <symbol id="flower" viewBox="-20 -20 40 40"><path d="M-19 0h38M0-19v38M-13-13l26 26M13-13l-26 26" stroke-width="7"/></symbol>
 </svg>
-<header><nav>
+<header><nav aria-label="Main">
 <a class="brand" href="#top"><svg><use href="#flower"/></svg>BEMO</a>
-<a href="#work">ผลงาน</a>
-<a href="#about">เกี่ยวกับผม</a>
-<a href="#activities">กิจกรรม</a>
+<a href="#about">About Me</a>
+<a href="#work">Projects</a>
+<a href="#activities">Activities</a>
 <a class="pill" href="https://github.com/BEMO-Panu" target="_blank" rel="noopener">GitHub <svg><use href="#out"/></svg></a>
 </nav></header>
 <main>
-<section class="hero" data-enter>
+<section id="about" aria-labelledby="about-title">
+<div class="intro">
 <div>
-<h1>Hi, I’m<br><em>BEMO.</em></h1>
-<p class="name">Panu Pornthawanwongsa</p>
-<p>ผมเรียนวิศวกรรมคอมพิวเตอร์ที่ มศว สนใจการพัฒนาเว็บและออกแบบ UI/UX ตั้งแต่เว็บสอนโครงสร้างข้อมูลไปจนถึงแอปสำหรับผู้ป่วยอัลไซเมอร์</p>
-<a href="#work" class="primary">ดูผลงาน <svg viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></svg></a>
+<p id="about-title">About Me</p>
+<h1>Panu<br>Pornthawanwongsa</h1>
+<p>I study computer engineering at Srinakharinwirot University. I design interfaces and build web apps, from a tool that shows how binary search trees work to games for people with Alzheimer’s disease.</p>
+<a href="#work" class="primary">View projects <svg viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></svg></a>
 </div>
-<img width="500" height="380" src="assets/studio.svg" alt="คอมพิวเตอร์เรโทรหน้าจอยิ้ม">
+<img width="296" height="355" src="assets/panu.jpg" alt="Panu Pornthawanwongsa">
+</div>
+<div class="bio">
+<div><h2>Education</h2>
+<b>Srinakharinwirot University (SWU)</b>
+<p>Bachelor of Engineering in Computer Engineering<br>Faculty of Engineering</p>
+<dl><div><dt>GPA</dt><dd>3.81</dd></div><div><dt>GPAX</dt><dd>3.73</dd></div></dl></div>
+<div><h2>Technical Skills</h2>
+<b>Programming &amp; Web Development</b><p>Python, C, Java, JavaScript, HTML, CSS</p>
+<b>Design &amp; Media</b><p>Photo, Canvas, CapCut, Lightroom, Blender</p></div>
+</div>
 </section>
 <section id="work">
-<h2>ผลงานที่เลือกมา <span>07</span></h2>
-<div class="catalog">
+<h2>Selected Projects <span>05</span></h2>
 <details>
-<summary><span>01</span><div><b>Binary Search Tree Visualizer</b><p>เว็บจำลองการทำงานของต้นไม้ค้นหาแบบทวิภาค</p></div><small>JavaScript</small></summary>
-<div class="description"><p>ผมทำเว็บให้ผู้เรียนทดลองเพิ่ม ลบ และท่องไปตามโหนดของต้นไม้ ผลลัพธ์แสดงทันทีบนแผนภาพ ช่วยให้เห็นว่าแต่ละคำสั่งเปลี่ยนโครงสร้างของต้นไม้อย่างไร</p><small>HTML5 · CSS · JavaScript</small></div>
+<summary><span>01</span><div><b>Binary Search Tree Visualizer</b><p>An interactive guide to binary search trees</p></div><small>JavaScript</small></summary>
+<div class="description"><p>I built a web app where students can insert and delete nodes and step through tree traversals. The diagram updates in real time so students can see how each operation works.</p><small>HTML5 · CSS · JavaScript</small></div>
 </details>
 <details>
-<summary><span>02</span><div><b>BrainFit</b><p>แอปกิจกรรมและเกมสำหรับผู้ป่วยอัลไซเมอร์</p></div><small>UI/UX · React.js</small></summary>
-<div class="description"><p>ผมรับผิดชอบการออกแบบ UI/UX และพัฒนาส่วนหน้าของแอป ร่วมกับทีมจากหลายสาขาเพื่อให้ผู้ใช้เข้าถึงกิจกรรมและเล่นเกมได้สะดวกขึ้น</p><small>React.js · UI/UX Design · Front-End Development</small></div>
+<summary><span>02</span><div><b>BrainFit</b><p>Interactive activities for people with Alzheimer’s disease</p></div><small>UI/UX · React.js</small></summary>
+<div class="description"><p>I designed the interface and built the front end. I worked with a multidisciplinary team to make the games and activities easier to find and use.</p><small>React.js · UI/UX Design · Front-End Development</small></div>
 </details>
 <details>
-<summary><span>03</span><div><b>TedE</b><p>ระบบคำนวณเกรดและจัดอันดับผลการเรียน</p></div><small>React.js · Firebase</small></summary>
-<div class="description"><p>ผมพัฒนาเว็บสำหรับจัดการข้อมูลนักศึกษาและรายวิชา คำนวณเกรดเฉลี่ยรายภาคและเกรดเฉลี่ยสะสม พร้อมตารางจัดอันดับผลการเรียน งานนี้รวมถึงการยืนยันตัวตน การเชื่อมต่อ API และการจัดการฐานข้อมูล</p><small>React.js · HTML5 · CSS · JavaScript · Firebase</small></div>
+<summary><span>03</span><div><b>TedE</b><p>A GPA calculator and academic leaderboard</p></div><small>React.js · Firebase</small></summary>
+<div class="description"><p>I built a platform for managing student records and courses, calculating semester and cumulative GPAs, and displaying academic rankings. I also implemented authentication, integrated APIs and managed the database.</p><small>React.js · HTML5 · CSS · JavaScript · Firebase</small></div>
 </details>
 <details>
-<summary><span>04</span><div><b>SepsisLens</b><p>ต้นแบบระบบประเมินความเสี่ยงภาวะพิษเหตุติดเชื้อ</p></div><small>Machine Learning</small></summary>
-<div class="description"><p>ผมพัฒนาต้นแบบที่ใช้ Machine Learning ประมวลผลข้อมูลผู้ป่วยเพื่อประเมินความเสี่ยงเบื้องต้น แดชบอร์ดจำลองการติดตามแบบเรียลไทม์ แสดงคะแนนความเสี่ยงและแจ้งเตือนเมื่อคะแนนถึงเกณฑ์ที่กำหนด</p><small>Python · Machine Learning · SQLite</small></div>
+<summary><span>04</span><div><b>SepsisLens</b><p>A machine learning prototype for early sepsis risk assessment</p></div><small>Machine Learning</small></summary>
+<div class="description"><p>I built a prototype that processes patient data to estimate sepsis risk. The dashboard simulates real-time monitoring, displays risk scores and triggers alerts when scores reach a predefined threshold.</p><small>Python · Machine Learning · SQLite</small></div>
 </details>
 <details>
-<summary><span>05</span><div><b>Two-Hands</b><p>แพลตฟอร์มซื้อขายและประมูลสินค้ามือสอง</p></div><small>Node.js · PostgreSQL</small></summary>
-<div class="description"><p>ผมพัฒนาทั้งหน้าร้านและระบบหลังบ้านสำหรับจัดการสินค้า ร้านค้า คำสั่งซื้อ และรีวิว รวมถึง REST API ฐานข้อมูล ระบบยืนยันตัวตน และการกำหนดสิทธิ์ผู้ใช้</p><small>HTML5 · CSS · JavaScript · Node.js · SQL · PostgreSQL · SQLite · Supabase</small></div>
+<summary><span>05</span><div><b>Two-Hands</b><p>A marketplace for buying, selling and auctioning secondhand goods</p></div><small>Node.js · PostgreSQL</small></summary>
+<div class="description"><p>I built the storefront and back end for managing products, shops, orders and reviews. I also developed REST APIs, managed the database and implemented authentication and access controls.</p><small>HTML5 · CSS · JavaScript · Node.js · SQL · PostgreSQL · SQLite · Supabase</small></div>
 </details>
-</div>
-<div class="projects">
-<button data-project="pichi">
-<span class="frame"><img src="assets/pichi.png" width="1440" height="900" alt="หน้าถ่ายรูป Pichi พร้อมฟิลเตอร์และแถบรูปสามช่อง"></span>
-<strong>Pichi! Photo Booth <svg><use href="#out"/></svg></strong>
-<span>ถ่าย 3 ช็อต เลือกฟิลเตอร์ แล้วเก็บเป็นแถบรูป</span>
-</button>
-<button data-project="needle">
-<span class="frame"><img src="assets/needle.png" width="1440" height="900" alt="หน้าเครื่องเล่นแผ่นเสียงสีส้มและคลังเพลงใน Needle"></span>
-<strong>Needle <svg><use href="#out"/></svg></strong>
-<span>ค้นหาเพลงแล้วฟังผ่านเครื่องเล่นแผ่นเสียงจำลอง</span>
-</button>
-</div>
-</section>
-<section id="about">
-<h2>เกี่ยวกับผม</h2>
-<div class="bio">
-<img width="296" height="355" src="assets/panu.jpg" alt="Panu Pornthawanwongsa">
-<div><h3>การศึกษา</h3>
-<b>มหาวิทยาลัยศรีนครินทรวิโรฒ (SWU)</b>
-<p>วิศวกรรมศาสตรบัณฑิต<br>สาขาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์</p>
-<dl><div><dt>GPA</dt><dd>3.81</dd></div><div><dt>GPAX</dt><dd>3.73</dd></div></dl></div>
-<div><h3>ทักษะ</h3>
-<b>ภาษาและการพัฒนาเว็บ</b><p>Python, C, Java, JavaScript, HTML, CSS</p>
-<b>งานออกแบบและสื่อ</b><p>Photo, Canvas, CapCut, Lightroom, Blender</p></div>
-</div>
 </section>
 <section id="activities">
-<h2>กิจกรรมและบทบาท <span>05</span></h2>
+<h2>Activities &amp; Leadership <span>05</span></h2>
 <div class="roles">
-<section><h3>SWU Run Together 2025 &amp; 2026</h3><small>หัวหน้าทีมช่างภาพ</small><p>วางแผนและแบ่งหน้าที่ช่างภาพ ประสานงานทีม และดูแลการถ่ายภาพตลอดงานวิ่งทั้งสองปี</p></section>
-<section><h3>Metaverse Workshop</h3><small>วิทยากร</small><p>สอนสร้างโมเดล 3 มิติด้วย Blender ช่วยผู้เข้าร่วมแก้ปัญหาทางเทคนิค และร่วมจัดอบรมให้โครงการ SWU Metaverse และโครงการร่วมกับคณะพยาบาลศาสตร์</p></section>
-<section><h3>ภาควิชาวิศวกรรมคอมพิวเตอร์</h3><small>หัวหน้าฝ่ายประชาสัมพันธ์</small><p>ดูแล Instagram ทางการของภาควิชาและประสานงานผลิตเนื้อหาเพื่อประชาสัมพันธ์กิจกรรม</p></section>
-<section><h3>I-Nam Cafe &amp; Bar</h3><small>ผู้พัฒนาโมเดล 3 มิติ · Metaverse Workshop</small><p>ร่วมกับทีมสร้างแบบจำลองสามมิติของสถานที่ด้วย Blender ตั้งแต่เริ่มขึ้นโมเดลจนจบโครงการ</p></section>
-<section><h3>SMO EG</h3><small>ทีมประชาสัมพันธ์</small><p>ถ่ายภาพกิจกรรม ผลิตสื่อประชาสัมพันธ์ และประสานงานกับทีมต่าง ๆ ในการเผยแพร่ผลงาน</p></section>
+<section><h3>SWU Run Together 2025 &amp; 2026</h3><small>Head of Photography</small><p>I led the photography team for both events, assigned roles and coordinated coverage throughout each run.</p></section>
+<section><h3>Metaverse Workshop</h3><small>Instructor</small><p>I taught 3D modeling in Blender and helped participants troubleshoot their work. I also supported training for SWU Metaverse and joint projects with the Faculty of Nursing.</p></section>
+<section><h3>Department of Computer Engineering</h3><small>Head of Public Relations</small><p>I managed the department’s official Instagram account and coordinated content promoting campus activities.</p></section>
+<section><h3>I-Nam Cafe &amp; Bar</h3><small>3D Model Developer · Metaverse Workshop</small><p>I worked with my team to recreate the venue in Blender, from the initial modeling stage to the finished 3D scene.</p></section>
+<section><h3>SMO EG</h3><small>Public Relations Team Member</small><p>I photographed events, created promotional materials and worked with other teams on public relations campaigns.</p></section>
 </div>
 </section>
 </main>
-<footer><a href="https://github.com/BEMO-Panu">github.com/BEMO-Panu <svg><use href="#out"/></svg></a><a href="#top">กลับด้านบน ↑</a></footer>
-<dialog aria-labelledby="project-title">
-<form method="dialog"><button aria-label="ปิด">×</button></form>
-<img id="detail" alt="">
-<article><h2 id="project-title"></h2><p></p><small></small></article>
-</dialog>
-<script>
-const details={
- pichi:['Pichi! Photo Booth','เลือกถ่ายจากกล้องหรือใช้ภาพจากเครื่องได้ทีละ 3 รูป ลองเปลี่ยนโทนสีได้ 12 แบบและปรับความเข้มก่อนบันทึกเป็น PNG ภาพทั้งหมดประมวลผลในเบราว์เซอร์ จึงไม่ต้องส่งรูปขึ้นเซิร์ฟเวอร์','JavaScript · Canvas 2D · MediaDevices'],
- needle:['Needle','เมื่อกดเล่นเพลง แผ่นเสียงจะหมุนและหัวเข็มจะเลื่อนตามเวลา เปิดไฟล์เพลงจากเครื่อง ฟังตัวอย่างจาก iTunes หรือค้นหาและเล่นวิดีโอ YouTube ได้ในหน้าเดียวกัน','JavaScript · Node.js · YouTube IFrame API']
-}
-const dialog=document.querySelector('dialog')
-for(const button of document.querySelectorAll('[data-project]')){
- button.onclick=()=>{
-  const [title,description,tools]=details[button.dataset.project]
-  const image=button.querySelector('img')
-  document.querySelector('#detail').src=image.src
-  document.querySelector('#detail').alt=image.alt
-  dialog.querySelector('h2').textContent=title
-  dialog.querySelector('p').textContent=description
-  dialog.querySelector('small').textContent=tools
-  dialog.showModal()
- }
-}
-dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
-</script>
+<footer><a href="https://github.com/BEMO-Panu">github.com/BEMO-Panu <svg><use href="#out"/></svg></a><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

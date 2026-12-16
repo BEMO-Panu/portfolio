@@ -1,9 +1,7 @@
-# BEMO Portfolio
+# Panu Pornthawanwongsa — Portfolio
 
-เว็บแนะนำตัว การศึกษา ทักษะ กิจกรรม และผลงาน 7 โครงการของ BEMO
+An English-language portfolio featuring education, technical skills, five projects and campus activities.
 
-เปิด index.html ในเบราว์เซอร์ หรือใช้ Python 3 รัน `python3 -m http.server 4180 --bind 127.0.0.1` ในโฟลเดอร์นี้
+Open index.html or run `python3 -m http.server 4180 --bind 127.0.0.1` and visit http://127.0.0.1:4180/.
 
-เว็บไซต์ใช้ HTML, CSS, JavaScript และฟอนต์ที่เก็บไว้ใน assets รองรับ GitHub Pages จากโฟลเดอร์รากของสาขา main โดยไม่ต้อง build
-
-ข้อมูลโครงการและข้อความแนะนำตัวอยู่ใน index.html รูปและฟอนต์อยู่ใน assets รายละเอียดสิทธิ์ฟอนต์อยู่ใน assets/licenses.txt
+The site uses static HTML and CSS. GitHub Pages can serve it from the root of the main branch. Font licenses are in assets/licenses.txt.
