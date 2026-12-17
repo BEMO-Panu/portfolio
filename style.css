@@ -11,8 +11,8 @@ a:active,button:active{transform:scale(.98)}
 svg{width:18px;height:18px;stroke:currentColor;stroke-width:2.4;fill:none}
 html{scroll-padding-top:84px}
 header{position:sticky;top:0;z-index:1;background:var(--paper);border-bottom:1px solid var(--line)}
-nav,main,footer{width:min(88%,1120px);margin:auto}
-nav,footer{display:flex;align-items:center;gap:34px;height:83px}
+nav,main{width:min(88%,1120px);margin:auto}
+nav{display:flex;align-items:center;gap:34px;height:83px}
 nav{justify-content:flex-end}
 .pill,.primary{border-radius:28px;padding:0 20px}
 .pill{border:1.5px solid var(--ink)}
@@ -21,7 +21,6 @@ nav{justify-content:flex-end}
 .primary:hover{background:#1533ca;color:white;transform:translateY(-2px)}
 
 h2{margin:0 0 26px;font-size:34px;font-weight:740;letter-spacing:-1.25px}
-footer{border-top:1px solid var(--line);justify-content:space-between}
 
 details{border-top:1px solid var(--line)}
 
@@ -78,7 +77,6 @@ h1{font-size:clamp(40px,6.65vw,84px);letter-spacing:-.065em;line-height:1.02;mar
  summary p{font-size:14px}
  summary small{display:none}
  .description{padding-left:31px}
- footer{font-size:13px;gap:4px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
@@ -94,3 +92,19 @@ details[open] summary b{color:var(--blue)}
  .intro-actions svg{width:16px}
 }
 @media(max-width:375px){.intro-actions a{width:100%}}
+#contact{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start;border-top:1px solid var(--ink);padding:40px 0 60px}
+#contact h2{margin-bottom:10px}
+#contact p{margin:0;color:#484e5d;line-height:1.65}
+.channels{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px}
+.channels small{width:100%;color:#535667;line-height:1.5}
+.profile{color:var(--blue)}
+.profile:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:950px){
+ #contact{grid-template-columns:1fr;gap:20px;padding:28px 0 40px}
+}
+@media(max-width:540px){
+ nav .pill{display:none}
+ .channels{gap:10px 16px}
+ .channels a{font-size:14px;gap:6px}
+ .channels .primary{padding:0 15px;height:46px}
+}
