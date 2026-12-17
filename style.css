@@ -108,3 +108,4 @@ details[open] summary b{color:var(--blue)}
  .channels a{font-size:14px;gap:6px}
  .channels .primary{padding:0 15px;height:46px}
 }
+.email{color:var(--blue);font-size:clamp(15px,2vw,21px);overflow-wrap:anywhere;max-width:100%}.email:hover{text-decoration:underline;text-underline-offset:4px}
