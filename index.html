@@ -15,8 +15,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Panu Pornthawanwongsa — Computer Engineering Portfolio">
 <meta name="twitter:card" content="summary_large_image">
-<script src="portfolio.js" defer></script>
-<link rel="stylesheet" href="style.css">
+<script src="portfolio.js?v=2" defer></script>
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body id="top">
 <a class="skip" href="#about">Skip to content</a>
@@ -29,10 +29,6 @@
 <a href="#activities">Activities</a>
 <a href="#contact">Contact</a>
 <a class="pill" href="https://github.com/BEMO-Panu" target="_blank" rel="noopener">GitHub <svg><use href="#out"/></svg></a>
-<button id="theme" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode">
-<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13a9.2 9.2 0 0 1-10-10A9.1 9.1 0 1 0 21 13Z"/></svg>
-<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg>
-</button>
 </nav></header>
 <main>
 <section id="about" aria-labelledby="about-title">
@@ -82,10 +78,13 @@
 <small>HTML5 · CSS · JavaScript</small>
 <div class="links"></div>
 </div>
+<div class="gallery">
+<a class="shot" href="assets/projects/bst.png" aria-label="Enlarge Binary Search Tree screenshot"><img loading="lazy" alt="CPE101 tree diagram with a step-by-step log of node insertions" width="2940" height="1668" src="assets/projects/bst.png"></a>
 <div class="tree">
 <svg viewBox="0 0 340 205" role="img" aria-label="Binary search tree example"></svg>
 <div><button id="insert">Insert 25</button><button id="walk">Traverse</button><button id="restart">Reset</button></div>
 <output aria-live="polite">Try adding a node or walking through the tree.</output>
+</div>
 </div>
 </div>
 </details>
@@ -112,7 +111,9 @@
 <small>Python · Machine Learning · SQLite</small>
 <div class="links"><a href="https://github.com/BEMO-Panu/Ai-Sepsis" target="_blank" rel="noopener">View on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://sepsislens-bemo.streamlit.app/" target="_blank" rel="noopener">Live demo <svg aria-hidden="true"><use href="#out"/></svg></a></div>
 </div>
-<div class="gallery"><a class="shot" href="assets/projects/sepsislens.jpg" aria-label="Enlarge SepsisLens demo"><img loading="lazy" alt="SepsisLens research demo" width="1360" height="900" src="assets/projects/sepsislens.jpg"></a></div>
+<div class="gallery">
+<a class="shot" href="assets/projects/sepsislens-dashboard.png" aria-label="Enlarge SepsisLens dashboard screenshot"><img loading="lazy" alt="SepsisLens ICU simulation comparing XGBoost scores and SIRS alerts over time" width="2940" height="1668" src="assets/projects/sepsislens-dashboard.png"></a>
+<a class="shot" href="assets/projects/sepsislens.jpg" aria-label="Enlarge SepsisLens demo"><img loading="lazy" alt="SepsisLens research demo" width="1360" height="900" src="assets/projects/sepsislens.jpg"></a></div>
 </div>
 </details>
 <details>

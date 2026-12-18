@@ -1,16 +1,3 @@
-const theme = document.querySelector('#theme')
-function applyTheme(dark) {
-  document.documentElement.classList.toggle('dark', dark)
-  theme.setAttribute('aria-pressed', dark)
-  theme.title = dark ? 'Switch to light mode' : 'Switch to dark mode'
-}
-try { applyTheme(localStorage.portfolioTheme === 'dark') } catch {}
-theme.onclick = () => {
-  const dark = !document.documentElement.classList.contains('dark')
-  applyTheme(dark)
-  try { localStorage.portfolioTheme = dark ? 'dark' : 'light' } catch {}
-}
-
 const links = [...document.querySelectorAll('nav a[href^="#"]')]
 const sections = links.map(link => document.querySelector(link.hash))
 const header = document.querySelector('header')
