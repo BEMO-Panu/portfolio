@@ -46,12 +46,14 @@ dd{margin:0;font-size:32px;font-weight:750;color:var(--blue);letter-spacing:-1px
 .roles h3{margin-bottom:3px}
 .roles small{font-size:15px}
 .roles p{margin-top:10px}
-.competition{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+.competition details{border:0;margin-top:6px}
+.competition summary{display:inline-flex;gap:10px;padding:0;min-height:44px;color:var(--blue)}
+.competition summary:after{width:24px;height:24px;font-size:18px}
+.competition details:not([open]) summary span:last-child,.competition details[open] summary span:first-child{display:none}
 .competition strong{color:var(--blue)}
 .event-photos{display:grid;grid-template-columns:2fr 1fr;gap:8px}
 .event-photos .shot:first-child{grid-row:span 2}
 .event-photos .shot img{height:100%;object-fit:cover}
-@media(max-width:760px){.competition{grid-template-columns:1fr;gap:16px}}
 .intro{display:grid;grid-template-columns:1fr 26%;align-items:center;gap:7%;padding:clamp(40px,5vw,72px) 0}
 .intro img{width:100%;height:auto;border-radius:20px}
 #about-title{color:var(--blue);font-size:18px;font-weight:750;margin:0 0 14px}
